@@ -6,8 +6,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in
 
 ![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv&logoColor=white)
-![pytest](https://img.shields.io/badge/tested_with-pytest-0A9EDC?logo=pytest&logoColor=white)
-![Stars](https://img.shields.io/badge/⭐_stars-0%2F24-FFE66D)
+![Stars](https://img.shields.io/badge/⭐_stars-2%2F24-FFE66D)
 
 </div>
 
@@ -15,7 +14,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in
 
 | Day | Puzzle | Part 1 | Part 2 | Solution |
 |:---:|--------|:------:|:------:|----------|
-| 01 | [Day 1](https://adventofcode.com/2026/day/1) | | | |
+| 01 | [Day 1](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | [day01](day01/solution.py) |
 | 02 | [Day 2](https://adventofcode.com/2026/day/2) | | | |
 | 03 | [Day 3](https://adventofcode.com/2026/day/3) | | | |
 | 04 | [Day 4](https://adventofcode.com/2026/day/4) | | | |
@@ -42,25 +41,20 @@ uv sync
 cp -r template day01
 ```
 
-1. Paste the example from the puzzle into `day01/example.txt` and set `EXPECTED_1` / `EXPECTED_2` in `test_solution.py`.
-2. Save your puzzle input as `day01/input.txt`.
-3. Implement `part1` / `part2` in `solution.py`.
-
-Both `.txt` files are gitignored. Without `example.txt` (e.g. in a fresh clone) the tests are skipped.
+1. Save your puzzle input as `day01/input.txt` (gitignored).
+2. Implement `part1` / `part2` in `solution.py`.
+3. Run it:
 
 ```sh
-uv run pytest day01                # check against the example
-uv run python day01/solution.py    # solve for your input
-uv run pytest                      # run all days
+uv run python day01/solution.py
 ```
 
 ## 📁 Structure
 
 ```
-template/            # copy this for each new day
-├── solution.py      # part1(data) / part2(data)
-└── test_solution.py # tests against example.txt
+template/        # copy this for each new day
+└── solution.py  # part1(data) / part2(data)
 ```
 
 > [!NOTE]
-> Puzzle text, examples and inputs are not committed, as [requested by the AoC author](https://adventofcode.com/about).
+> Puzzle text and inputs are not committed, as [requested by the AoC author](https://adventofcode.com/about).
