@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# AoC asks not to publish puzzle text or inputs: https://adventofcode.com/about
+input.txt
+example.txt
