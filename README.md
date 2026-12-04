@@ -6,6 +6,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in
 
 ![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv&logoColor=white)
+![pytest](https://img.shields.io/badge/tested_with-pytest-0A9EDC?logo=pytest&logoColor=white)
 ![Stars](https://img.shields.io/badge/⭐_stars-2%2F24-FFE66D)
 
 </div>
@@ -49,11 +50,18 @@ cp -r template day01
 uv run python day01/solution.py
 ```
 
+4. Once accepted, put the answers into `ANSWER_1` / `ANSWER_2` in `test_solution.py`, so refactors can't break them:
+
+```sh
+uv run pytest    # all days; skipped where input.txt is missing
+```
+
 ## 📁 Structure
 
 ```
-template/        # copy this for each new day
-└── solution.py  # part1(data) / part2(data)
+template/             # copy this for each new day
+├── solution.py       # part1(data) / part2(data)
+└── test_solution.py  # checks your accepted answers against input.txt
 ```
 
 > [!NOTE]
