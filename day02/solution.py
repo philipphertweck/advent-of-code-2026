@@ -11,10 +11,7 @@ def part1(data: str) -> int:
     for new_loc in path:
         r_curr = distances_from_r[current_loc]
         r_new = distances_from_r[new_loc]
-        if r_curr < r_new:
-            path_traveled += abs(r_curr - r_new)
-        else:
-            path_traveled += distances_from_r["r"] + r_new - r_curr
+        path_traveled += (r_new - r_curr) % 6 or 6
         current_loc = new_loc
 
     return path_traveled
