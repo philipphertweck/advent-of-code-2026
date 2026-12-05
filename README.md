@@ -7,7 +7,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in
 ![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv&logoColor=white)
 ![pytest](https://img.shields.io/badge/tested_with-pytest-0A9EDC?logo=pytest&logoColor=white)
-![Stars](https://img.shields.io/badge/⭐_stars-2%2F24-FFE66D)
+![Stars](https://img.shields.io/badge/⭐_stars-4%2F24-FFE66D)
 
 </div>
 
@@ -16,7 +16,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in
 | Day | Puzzle | Part 1 | Part 2 | Solution |
 |:---:|--------|:------:|:------:|----------|
 | 01 | [Day 1](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | [day01](day01/solution.py) |
-| 02 | [Day 2](https://adventofcode.com/2026/day/2) | | | |
+| 02 | [Day 2](https://adventofcode.com/2026/day/2) | ⭐ | ⭐ | [day02](day02/solution.py) |
 | 03 | [Day 3](https://adventofcode.com/2026/day/3) | | | |
 | 04 | [Day 4](https://adventofcode.com/2026/day/4) | | | |
 | 05 | [Day 5](https://adventofcode.com/2026/day/5) | | | |
